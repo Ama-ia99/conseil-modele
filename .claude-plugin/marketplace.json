@@ -1,0 +1,1 @@
+{ "name": "mods-perso", "owner": { "name": "Ama-ia99" }, "plugins": [{ "name": "conseil-modele", "source": "./conseil-modele" }] }
