@@ -6,7 +6,7 @@ test('nom lisible', () => {
   expect(nameOf('claude-sonnet-5-6')).toBe('Sonnet 5.6')
 })
 test('type de tâche', () => {
-  expect(kindOf('https://www.youtube.com/watch?v=x Education bonhomme')).toBe('long')
+  expect(kindOf('https://www.youtube.com/watch?v=x refais cette vidéo')).toBe('long')
   expect(kindOf('copie le mp4 dans téléchargements')).toBe('mini')
   expect(kindOf('fais-moi un titre et une description')).toBe('court')
 })

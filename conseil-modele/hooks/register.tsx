@@ -28,7 +28,7 @@ export const advice = (model: string, kind: Kind) => {
 
 // consigne donnée à Claude : voyage avec le widget, sans dépendre du CLAUDE.md de l'ordinateur
 export const CONSIGNE = `# Conseil de modèle
-L'utilisatrice ne sait pas quel modèle choisir. Au début de chaque nouvelle tâche, comparer le modèle actif à la tâche :
+La personne ne sait pas quel modèle choisir. Au début de chaque nouvelle tâche, comparer le modèle actif à la tâche :
 tâche longue (remake, montage, storyboard, rendu, gros code) : Opus 5.6, /model opus ; petite tâche (1 à 5 min) : Sonnet 5.6, /model sonnet ; tâche minuscule (lister, ouvrir, renommer, copier) : Haiku 5.5, /model haiku. Si Opus 5.5 est actif, conseiller de le quitter.
 Si le modèle ne convient pas, mettre UNE ligne en haut de la réponse puis faire la tâche sans attendre : "🔁 Modèle : tu es sur X, tape /model ... = Y (type de tâche)". S'il convient, ne rien dire. Pas deux fois pour la même tâche.`
 
